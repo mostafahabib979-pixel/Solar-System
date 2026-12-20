@@ -5,4 +5,9 @@
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+.vs/
 .DS_Store
+.vs/
+obj/
+*.csproj
+*.sln
